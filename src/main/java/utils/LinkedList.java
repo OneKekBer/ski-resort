@@ -1,6 +1,8 @@
+package utils;
+
 import java.util.Iterator;
 
-public class LinkedList<T> implements IList<T>, Iterable<T> {
+public class LinkedList<T> implements IList<T> {
     private class Node {
         private Node next;
         private T value;
@@ -30,6 +32,21 @@ public class LinkedList<T> implements IList<T>, Iterable<T> {
 
         tail.next = newNode;
         tail = newNode;
+    }
+
+    @Override
+    public T getById(int id) {
+        return null;
+    }
+
+    @Override
+    public T popFirst() {
+        return null;
+    }
+
+    @Override
+    public boolean isEmpty() {
+        return false;
     }
 
     @Override
